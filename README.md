@@ -9,8 +9,9 @@ secondary CWE-200 (Exposure of Sensitive Information to an Unauthorized Actor)
 **Tested on:** Meilisearch v1.58.0, HEAD `78b61e06e7f861c762ccc231b6acf02cb96057f0`
 (26 November 2026)
 **Reported:** 26 November 2026 by email to security@meilisearch.com ·
-**Fix:** PR #6771 "Redact API Keys", merged 7 December 2026, released in
-v1.60.0 the same day
+**Fix:** [PR #6771 "Redact API Keys"](https://github.com/meilisearch/meilisearch/pull/6771),
+merged 7 December 2026, released in
+[v1.60.0](https://github.com/meilisearch/meilisearch/releases/tag/v1.60.0) the same day
 
 ## Summary
 
@@ -45,8 +46,12 @@ the pinned source plus a simulation of the log emission (20/20 checks).
   analysis and proof of concept.
 - **2 December 2026** — Clément Renault, CTO & co-founder of Meilisearch,
   replied: "Thank you for the report. Very useful." He assessed the severity
-  lower than reported and linked the fix, PR #6771.
-- **7 December 2026** — PR #6771 merged and released in v1.60.0. The release
+  lower than reported and linked the fix,
+  [PR #6771](https://github.com/meilisearch/meilisearch/pull/6771).
+- **7 December 2026** — [PR #6771](https://github.com/meilisearch/meilisearch/pull/6771)
+  merged and released in
+  [v1.60.0](https://github.com/meilisearch/meilisearch/releases/tag/v1.60.0).
+  The release
   notes describe the fix as an "internally reported issue" and do not credit
   the reporter.
 
